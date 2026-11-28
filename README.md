@@ -1,0 +1,1 @@
+A demo of the first full act of TMNT the Arcade Game for Intellivision. Includes the full first stage & enemies, 4 playable turtles, the boss fight with Bebop, and all cut scenes and intermissions. The game uses Intellivoice but is not required. Plays on jzintv, Intellivision Sprint and real hardware. Please enjoy, and feel free to report any bugs or suggestions. 
